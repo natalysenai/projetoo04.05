@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sistema de Alunos</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Cadastro de Alunos</h1>
+    </header>
+
+    <main>
+      <div id="container">
+        <div id="ladoesquerdo">
+          <form id="form">
+            <input type="text" id="nome" placeholder="Nome" required />
+            <input type="text" id="turma" placeholder="Turma" required />
+            <input
+              type="number"
+              id="tempo"
+              placeholder="Tempo (min)"
+              required
+            />
+            <input type="file" id="foto" accept="image/*" />
+            <button type="submit">Cadastrar</button>
+          </form>
+
+          <div id="lista"></div>
+        </div>
+
+        <div id="ladodireito">
+          <canvas id="grafico"></canvas>
+        </div>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
